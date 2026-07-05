@@ -1,0 +1,1 @@
+The file 'dsa_notes.txt' contains exactly 17 words.
